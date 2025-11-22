@@ -1,0 +1,188 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+}
+
+a {
+    color: #7875fe;
+    text-decoration: none
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: block;
+}
+
+header {
+    top: 0;
+    padding: 20px 0;
+    position: sticky;
+    background-color: #384657;
+}
+
+header a {
+    color: whitesmoke;
+    padding: 30px;
+}
+
+header .container {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+.visit img {
+    padding-left: 100px;
+    padding-right: 15px;
+    border-style: none;
+}
+
+.visit .container {
+    justify-content: space-between;
+    display: flex;
+    padding-top: 60px;
+    margin-bottom: 0;
+}
+
+.visit .text {
+    max-width: 445px;
+    padding: 70px 0 0;
+    padding-right: 50px;
+}
+
+.visit title {
+    max-width: 100px;
+    margin: 0 0 30px;
+    padding-inline: 0 0 0;
+}
+.visit a {
+    padding: 22px 89px;
+    display: inline-block;
+    border: 1px solid #7875fe;
+}
+
+
+.materials .container {
+    background-color: #EBEBEB;
+    padding: 60px;
+}
+
+.materials .materials-grid {
+    max-width: 1000px; 
+    margin: 0 auto; 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 200px;
+    padding-bottom: 50px;
+}
+
+.material {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+
+
+.materialBig {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px; 
+    margin: 0 auto; 
+    
+}
+
+.materialBig .text2 {
+    padding: 0 15px;
+    margin-top: 60px;
+}
+
+.materialBig .img2 {
+    padding: 0 15px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 90px 50px;
+}
+
+.partners .container {
+    background-color: #EBEBEB;
+    padding: 90px 50px;
+}
+
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.partner {
+    display: flex;
+    border: 1px solid #c4c4c4;
+    align-items: center;
+    height: 135px;
+    justify-content: center;
+}
+
+.sketch .container {
+    justify-content: space-between;
+    display: flex;
+    padding-top: 90px;
+}
+
+.text3 {
+    padding-right: 50px;
+    max-width: 350px;
+    padding-top: 50px;
+}
+
+.img3 {
+    padding: 0 15px;
+}
+
+.sketch h2 {
+    margin: 0 0 10px;
+}
+.sketch a {
+    padding: 22px 89px;
+    display: inline-block;
+    border: 1px solid #7875fe;
+}
+
+.contacts .container {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    height: 70px;
+}
+
+.contacts .contacts {
+    display: flex;
+}
+
+.contacts {
+    background-color: #384657;
+}
+
+.contact {
+    align-items: center;
+    padding-right: 30px;
+}
+
+footer {
+    text-align: center;
+    height: 10px;
+}
+
+.mat {
+    max-width: 100%;
+}
+
+.social {
+    width: 40px;
+}
